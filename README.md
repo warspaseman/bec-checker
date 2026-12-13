@@ -1,4 +1,4 @@
-# BEC Checker — rule-based detection of Business Email Compromise
+# BEC Checker rule-based detection of Business Email Compromise
 
 Diploma project: *Research on Corporate Communication Protection Against BEC Attacks
 and Development of an Intelligent Filtering Module* (Astana IT University).
