@@ -1,0 +1,22 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=gmail.com;
+ dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: Aigerim Kassymova <aigerim.kassymova.work@gmail.com>
+To: HR Department <hr@company.kz>
+Subject: Direct deposit change
+Date: Wed, 09 Dec 2026 07:50:00 +0500
+Message-ID: <en_bec_05_payroll_redirect@gmail.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi,
+
+I recently switched banks and would like my salary for this month to go to my new account. Could you please update my payroll details before the next pay run?
+
+Bank: Example Bank JSC
+IBAN: KZ27 5557 0006 1212 3434
+Name: Aigerim Kassymova
+
+I'm working remotely this week, so email is the best way to reach me. Thank you!
+
+Aigerim

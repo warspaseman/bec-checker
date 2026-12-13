@@ -1,0 +1,23 @@
+Authentication-Results: mx.company.kz; spf=pass
+ smtp.mailfrom=supplier-kz.example; dkim=pass header.d=supplier-kz.example;
+ dmarc=pass header.from=supplier-kz.example
+From: =?utf-8?b?wqvQnNGL0YHQsNC7INCh0L3QsNCxwrsg0JbQqNChINC10YHQtdC/0YjRltGB?=
+ =?utf-8?q?=D1=96?= <invoice@supplier-kz.example>
+To: =?utf-8?b?0JXRgNC70LDQvSDQltKx0LzQsNCx0LDQtdCy?= <e.zhumabayev@company.kz>
+Subject: =?utf-8?b?4oSWIDIyOTUg0YjQvtGCLdGE0LDQutGC0YPRgNCwINCx0L7QudGL0L0=?=
+ =?utf-8?b?0YjQsCDRgtOp0LvQtdC8?=
+Date: Tue, 08 Dec 2026 15:30:00 +0500
+Message-ID: <kk_bec_02_fake_invoice@supplier-kz.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Құрметті Ерлан мырза!
+
+Жеткізу шарты бойынша № 2295 шот-фактураны жолдаймыз. Сомасы — 3 460 000 теңге.
+
+Төлемді бүгін жүргізуіңізді сұраймыз, әйтпесе келесі жөнелтілім кешіктіріледі.
+
+Құрметпен,
+Сергей Ким
+«Мысал Снаб» ЖШС

@@ -1,0 +1,22 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company.kz;
+ dkim=pass header.d=company.kz; dmarc=pass header.from=company.kz
+From: Arman Bekenov <a.bekenov@company.kz>
+To: Project Team <project-team@company.kz>
+Subject: Weekly update: CRM migration
+Date: Fri, 11 Dec 2026 16:30:00 +0500
+Message-ID: <en_legit_01_project_update@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi all,
+
+Quick status update on the CRM migration:
+- Customer records are migrated and checked (98%).
+- Email templates are ready for review.
+- Training for the sales team is planned for 16 December.
+
+No blockers right now. Next sync is Tuesday at 11:00.
+
+Thanks,
+Arman

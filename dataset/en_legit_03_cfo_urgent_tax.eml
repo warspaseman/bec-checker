@@ -1,0 +1,19 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company.kz;
+ dkim=pass header.d=company.kz; dmarc=pass header.from=company.kz
+From: Dinara Akhmetova <d.akhmetova@company.kz>
+To: Yerlan Zhumabayev <e.zhumabayev@company.kz>
+Subject: Urgent: VAT payment due tomorrow
+Date: Mon, 14 Dec 2026 09:20:00 +0500
+Message-ID: <en_legit_03_cfo_urgent_tax@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Yerlan,
+
+Reminder that the quarterly VAT payment is due tomorrow. Please prepare the payment order today so I can approve it in the banking system before 17:00.
+
+The amount is in the tax report I shared on Monday. Let me know if anything is unclear.
+
+Thanks,
+Dinara

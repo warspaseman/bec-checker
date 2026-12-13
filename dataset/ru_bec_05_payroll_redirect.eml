@@ -1,0 +1,25 @@
+Authentication-Results: mx.company.kz; spf=fail smtp.mailfrom=company.kz;
+ dkim=none; dmarc=fail header.from=company.kz
+From: =?utf-8?b?0JDQudCz0LXRgNC40Lwg0JrQsNGB0YvQvNC+0LLQsA==?=
+ <a.kassymova@company.kz>
+To: =?utf-8?b?0JPRg9C70YzQvNC40YDQsCDQntC80LDRgNC+0LLQsA==?= <hr@company.kz>
+Reply-To: aigerim.kassymova.88@gmail.com
+Subject: =?utf-8?b?0KHQvNC10L3QsCDQutCw0YDRgtGLINC00LvRjyDQt9Cw0YDQv9C70LA=?=
+ =?utf-8?q?=D1=82=D1=8B?=
+Date: Mon, 14 Dec 2026 08:30:00 +0500
+Message-ID: <ru_bec_05_payroll_redirect@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Гульмира, здравствуйте!
+
+Я открыла карту в другом банке, старую закрываю. Можно ли перечислить зарплату за декабрь уже на новую карту? Данные ниже:
+
+Банк: АО «Пример Банк»
+Счёт: KZ30 5551 0002 9876 5432
+Получатель: Касымова Айгерим
+
+Если нужно заявление, подпишу позже, сейчас на выезде. Спасибо!
+
+Айгерим

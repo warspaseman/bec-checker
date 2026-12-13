@@ -1,0 +1,21 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company.kz;
+ dkim=pass header.d=company.kz; dmarc=pass header.from=company.kz
+From:
+ =?utf-8?b?0JTQuNC90LDRgNCwINCQ0YXQvNC10YLQvtCy0LA=?= <d.akhmetova@company.kz>
+To: =?utf-8?b?0prQsNGA0LbRiyDQsdOp0LvRltC80ZY=?= <finance@company.kz>
+Subject: =?utf-8?b?0JbRi9C70LTRi9KbINC10YHQtdC/INCx0L7QudGL0L3RiNCwINC60LU=?=
+ =?utf-8?b?0LfQtNC10YHRgw==?=
+Date: Tue, 08 Dec 2026 09:30:00 +0500
+Message-ID: <kk_legit_01_meeting@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Әріптестер, сәлеметсіздер ме!
+
+Жылдық есепті талқылау үшін 11 желтоқсан, жұма күні сағат 11:00-де №2 мәжіліс залында кездесеміз.
+
+Әркім өз бөлімінің қысқаша қорытындысын дайындап келсін.
+
+Динара Ахметова
+Қаржы директоры

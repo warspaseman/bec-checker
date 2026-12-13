@@ -1,0 +1,22 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company.kz;
+ dkim=pass header.d=company.kz; dmarc=pass header.from=company.kz
+From: =?utf-8?b?0JPRg9C70YzQvNC40YDQsCDQntC80LDRgNC+0LLQsCwg0L7RgtC00LXQuw==?=
+ =?utf-8?q?_?==?utf-8?b?0LrQsNC00YDQvtCy?= <hr@company.kz>
+To: =?utf-8?b?0JLRgdC1INGB0L7RgtGA0YPQtNC90LjQutC4?= <all@company.kz>
+Subject: =?utf-8?b?0JLRi9C/0LvQsNGC0LAg0LfQsNGA0LDQsdC+0YLQvdC+0Lkg0L/Qu9Cw?=
+ =?utf-8?b?0YLRiyDQt9CwINC00LXQutCw0LHRgNGM?=
+Date: Thu, 10 Dec 2026 12:00:00 +0500
+Message-ID: <ru_legit_04_hr_salary_notice@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Уважаемые коллеги!
+
+Заработная плата за декабрь будет перечислена 25 декабря, до новогодних праздников.
+
+Если вы сменили банк или открыли новую карту, обновите данные лично в отделе кадров (каб. 305) с документом из банка до 20 декабря. Изменения по электронной почте мы не принимаем.
+
+С уважением,
+Гульмира Омарова
+Отдел кадров

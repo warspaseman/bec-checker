@@ -1,0 +1,19 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company.kz;
+ dkim=pass header.d=company.kz; dmarc=pass header.from=company.kz
+From: Aigerim Kassymova <a.kassymova@company.kz>
+To: Gulmira Omarova <hr@company.kz>
+Subject: Vacation request 28-30 December
+Date: Mon, 07 Dec 2026 15:00:00 +0500
+Message-ID: <en_legit_05_vacation_request@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Dear Gulmira,
+
+I would like to request annual leave from 28 to 30 December. My tasks are handed over to Arman, and the team lead has approved the dates.
+
+Please let me know if I need to fill in any additional forms.
+
+Best regards,
+Aigerim

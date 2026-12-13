@@ -1,0 +1,21 @@
+Authentication-Results: mx.company.kz; spf=pass
+ smtp.mailfrom=supplier.example; dkim=pass header.d=supplier.example;
+ dmarc=pass header.from=supplier.example
+From: =?utf-8?b?0KHQtdGA0LPQtdC5INCa0LjQvA==?= <s.kim@supplier.example>
+To: =?utf-8?b?0JXRgNC70LDQvSDQltKx0LzQsNCx0LDQtdCy?= <e.zhumabayev@company.kz>
+Subject: =?utf-8?b?4oSWIDIyOTYg0YjQvtGCLdGE0LDQutGC0YPRgNCw?=
+Date: Wed, 09 Dec 2026 14:45:00 +0500
+Message-ID: <kk_legit_03_supplier_invoice@supplier.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Ерлан мырза, сәлеметсіз бе!
+
+Желтоқсан айындағы жеткізілім үшін № 2296 шот-фактураны жолдаймыз. Сомасы — 512 000 теңге. Төлем мерзімі — шартқа сәйкес 10 жұмыс күні.
+
+Деректемелер өзгерген жоқ, шарттағыдай.
+
+Құрметпен,
+Сергей Ким
+«Мысал Снаб» ЖШС

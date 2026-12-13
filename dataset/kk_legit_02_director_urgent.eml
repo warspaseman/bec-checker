@@ -1,0 +1,19 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company.kz;
+ dkim=pass header.d=company.kz; dmarc=pass header.from=company.kz
+From: =?utf-8?b?0J3SsdGA0LvQsNC9INCQ0YHQsNC90L7Qsg==?= <n.asanov@company.kz>
+To: =?utf-8?b?0prQsNGA0LbRiyDQsdOp0LvRltC80ZY=?= <finance@company.kz>
+Subject: =?utf-8?b?0KjSsdKT0YvQuzog0YHQsNC70YvSmyDQtdGB0LXQsdGW?=
+Date: Mon, 14 Dec 2026 09:05:00 +0500
+Message-ID: <kk_legit_02_director_urgent@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Әріптестер, сәлеметсіздер ме.
+
+Салық есебін тапсыру мерзімі бүгін аяқталады. Барлық құжаттарды күн соңына дейін Динара Маратовнаға жіберіңіздер, ол тексеріп, қол қояды.
+
+Сұрақтар болса, маған ішкі телефон арқылы хабарласыңыздар: 101.
+
+Н. Асанов
+Бас директор

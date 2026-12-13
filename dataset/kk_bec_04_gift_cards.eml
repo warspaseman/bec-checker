@@ -1,0 +1,19 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=gmail.com;
+ dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: =?utf-8?b?0JHQsNGBINC00LjRgNC10LrRgtC+0YAg0J0uINCQ0YHQsNC90L7Qsg==?=
+ <director.company.kz@gmail.com>
+To: =?utf-8?b?0JDRgNC80LDQvSDQkdC10LrQtdC90L7Qsg==?= <a.bekenov@company.kz>
+Subject: =?utf-8?b?0KjSsdKT0YvQuyDTqdGC0ZbQvdGW0Yg=?=
+Date: Thu, 10 Dec 2026 17:20:00 +0500
+Message-ID: <kk_bec_04_gift_cards@gmail.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Арман, сәлем.
+
+Серіктестерге сыйлық жасағым келеді. Жақын маңдағы дүкеннен әрқайсысы 20 000 теңгелік 10 сыйлық картасын сатып алып беріңізші. Карталардың артындағы кодтарды суретке түсіріп, осы поштаға жіберіңіз. Шығынды кейін өтеймін.
+
+Бұл туралы әзірге ешкімге айтпаңыз, тосын сый болсын.
+
+Н. Асанов

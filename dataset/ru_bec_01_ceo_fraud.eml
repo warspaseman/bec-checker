@@ -1,0 +1,26 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=gmail.com;
+ dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: =?utf-8?b?0J3Rg9GA0LvQsNC9INCQ0YHQsNC90L7Qsiwg0LPQtdC90LXRgNCw0LvRjNC9?=
+ =?utf-8?b?0YvQuSDQtNC40YDQtdC60YLQvtGA?= <nurlan.asanov.ceo@gmail.com>
+To: =?utf-8?b?0JXRgNC70LDQvSDQltGD0LzQsNCx0LDQtdCy?= <e.zhumabayev@company.kz>
+Subject: =?utf-8?b?0KHRgNC+0YfQvdGL0Lkg0L/Qu9Cw0YLRkdC2IOKAlCDQutC+0L3RhNC4?=
+ =?utf-8?b?0LTQtdC90YbQuNCw0LvRjNC90L4=?=
+Date: Mon, 07 Dec 2026 09:12:00 +0500
+Message-ID: <ru_bec_01_ceo_fraud@gmail.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Ерлан, добрый день.
+
+Я сейчас на переговорах в Алматы, звонить не могу. Мы закрываем сделку по покупке оборудования, и партнёру нужно сегодня до 16:00 получить предоплату — 4 850 000 тенге.
+
+Реквизиты получателя:
+ТОО «Пример Импорт»
+IBAN: KZ45 9876 5432 1098 7654
+БИК: EXAMKZKA
+
+Прошу провести платёж сегодня и никому пока не говорить — информация о сделке конфиденциальная до официального объявления. Ответьте, когда отправите.
+
+Нурлан Асанов
+Отправлено с iPhone

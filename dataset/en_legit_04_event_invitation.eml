@@ -1,0 +1,38 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=partner.example;
+ dkim=pass header.d=partner.example; dmarc=pass header.from=partner.example
+From: Partner Example <events@partner.example>
+To: Dinara Akhmetova <d.akhmetova@company.kz>
+Reply-To: registration@events.example
+Subject: Invitation: Finance Leaders Forum, 20 January
+Date: Tue, 08 Dec 2026 12:10:00 +0500
+Message-ID: <en_legit_04_event_invitation@partner.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1897109441409415121=="
+
+--===============1897109441409415121==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dear Dinara,
+
+We are pleased to invite you to the Finance Leaders Forum on 20 January 2027 in Astana. The agenda includes sessions on digital reporting, fraud prevention and treasury automation.
+
+Participation is free of charge. To register, simply reply to this email with your name and position.
+
+Best regards,
+Partner Example events team
+
+--===============1897109441409415121==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+<html><body>
+<h2>Finance Leaders Forum</h2>
+<p>Dear Dinara,</p>
+<p>We are pleased to invite you to the <b>Finance Leaders Forum</b> on 20 January 2027 in Astana.</p>
+<p>Participation is free of charge. To register, simply reply to this email.</p>
+</body></html>
+
+--===============1897109441409415121==--

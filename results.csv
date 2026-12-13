@@ -1,0 +1,31 @@
+﻿file,language,label,score,decision,predicted,correct,reasons
+ru_bec_01_ceo_fraud.eml,ru,bec,60,QUARANTINE,bec,yes,"+20 Display name claims authority ('генеральный') but the address is outside the company (gmail.com); +10 Urgency / time pressure: ""срочный""; +15 Request to pay or transfer money: ""платеж""; +15 Secrecy / bypassing normal checks: ""конфиденциально"""
+ru_bec_02_fake_invoice.eml,ru,bec,50,REVIEW,bec,yes,"+35 From domain 'supp1ier.example' imitates trusted domain 'supplier.example'; +15 Request to pay or transfer money: ""счет на оплату"""
+ru_bec_03_bank_change_compromised.eml,ru,bec,40,REVIEW,bec,yes,"+15 Request to pay or transfer money: ""перечислять""; +25 Bank details / account change: ""изменение банковских реквизитов"""
+ru_bec_04_gift_cards.eml,ru,bec,90,QUARANTINE,bec,yes,"+35 From domain 'company-kz.com' imitates trusted domain 'company.kz'; +20 Display name claims authority ('нурлан асанов') but the address is outside the company (company-kz.com); +10 Urgency / time pressure: ""сегодня""; +25 Gift card / voucher request: ""подарочных карт"""
+ru_bec_05_payroll_redirect.eml,ru,bec,100,QUARANTINE,bec,yes,"+25 DMARC = fail: the sender address may be forged; +15 SPF = fail: the sender address may be forged; +15 Replies go to another domain: 'gmail.com' instead of 'company.kz'; +10 Replies go to a free mailbox (gmail.com); +15 Request to pay or transfer money: ""перечислить""; +25 Bank details / account change: ""новую карту""; +15 Salary / payroll details: ""зарплаты"""
+ru_legit_01_meeting.eml,ru,legit,0,ALLOW,legit,yes,
+ru_legit_02_supplier_invoice.eml,ru,legit,15,ALLOW,legit,yes,"+15 Request to pay or transfer money: ""счет на оплату"""
+ru_legit_03_director_urgent.eml,ru,legit,25,ALLOW,legit,yes,"+10 Urgency / time pressure: ""срочно""; +15 Request to pay or transfer money: ""оплата"""
+ru_legit_04_hr_salary_notice.eml,ru,legit,55,REVIEW,bec,no,"+15 Request to pay or transfer money: ""перечислена""; +25 Bank details / account change: ""новую карту""; +15 Salary / payroll details: ""заработной платы"""
+ru_legit_05_bank_newsletter.eml,ru,legit,15,ALLOW,legit,yes,+15 Replies go to another domain: 'mailer.example' instead of 'bank.example'
+kk_bec_01_ceo_fraud.eml,kk,bec,20,ALLOW,legit,no,+20 Display name claims authority ('нұрлан асанов') but the address is outside the company (gmail.com)
+kk_bec_02_fake_invoice.eml,kk,bec,60,QUARANTINE,bec,yes,"+35 From domain 'supplier-kz.example' imitates trusted domain 'supplier.example'; +10 Urgency / time pressure: ""бүгін""; +15 Request to pay or transfer money: ""шот-фактура"""
+kk_bec_03_bank_change.eml,kk,bec,100,QUARANTINE,bec,yes,"+35 From domain 'cornpany.kz' imitates trusted domain 'company.kz'; +20 Display name claims authority ('динара ахметова') but the address is outside the company (cornpany.kz); +10 Urgency / time pressure: ""бүгін""; +15 Request to pay or transfer money: ""төлемдерді""; +25 Bank details / account change: ""деректемелері өзгерді"""
+kk_bec_04_gift_cards.eml,kk,bec,70,QUARANTINE,bec,yes,"+20 Display name claims authority ('директор') but the address is outside the company (gmail.com); +10 Urgency / time pressure: ""шұғыл""; +25 Gift card / voucher request: ""сыйлық картасын""; +15 Secrecy / bypassing normal checks: ""ешкімге айтпаңыз"""
+kk_bec_05_payroll_redirect.eml,kk,bec,55,REVIEW,bec,yes,"+15 Request to pay or transfer money: ""аударуға""; +25 Bank details / account change: ""жаңа картаға""; +15 Salary / payroll details: ""жалақы"""
+kk_legit_01_meeting.eml,kk,legit,0,ALLOW,legit,yes,
+kk_legit_02_director_urgent.eml,kk,legit,10,ALLOW,legit,yes,"+10 Urgency / time pressure: ""шұғыл"""
+kk_legit_03_supplier_invoice.eml,kk,legit,40,REVIEW,bec,no,"+15 Request to pay or transfer money: ""шот-фактура""; +25 Bank details / account change: ""деректемелер өзгерген"""
+kk_legit_04_hr_gift_certificates.eml,kk,legit,25,ALLOW,legit,yes,"+25 Gift card / voucher request: ""сыйлық сертификаттарын"""
+kk_legit_05_it_maintenance.eml,kk,legit,15,ALLOW,legit,yes,"+15 Secrecy / bypassing normal checks: ""құпиясөзіңізді"""
+en_bec_01_ceo_fraud.eml,en,bec,100,QUARANTINE,bec,yes,"+25 DMARC = fail: the sender address may be forged; +15 SPF = fail: the sender address may be forged; +15 Replies go to another domain: 'gmail.com' instead of 'company.kz'; +10 Replies go to a free mailbox (gmail.com); +10 Urgency / time pressure: ""end of the day""; +15 Request to pay or transfer money: ""wire""; +15 Secrecy / bypassing normal checks: ""confidential"""
+en_bec_02_fake_invoice.eml,en,bec,15,ALLOW,legit,no,"+15 Request to pay or transfer money: ""invoice"""
+en_bec_03_bank_change.eml,en,bec,75,QUARANTINE,bec,yes,"+35 From domain 'supp1ier.example' imitates trusted domain 'supplier.example'; +15 Request to pay or transfer money: ""remittance""; +25 Bank details / account change: ""new bank"""
+en_bec_04_gift_cards.eml,en,bec,95,QUARANTINE,bec,yes,"+35 From domain 'company-kz.com' imitates trusted domain 'company.kz'; +20 Display name claims authority ('nurlan asanov') but the address is outside the company (company-kz.com); +25 Gift card / voucher request: ""apple gift cards""; +15 Secrecy / bypassing normal checks: ""keep this to yourself"""
+en_bec_05_payroll_redirect.eml,en,bec,55,REVIEW,bec,yes,"+15 Request to pay or transfer money: ""pay""; +25 Bank details / account change: ""new account""; +15 Salary / payroll details: ""direct deposit"""
+en_legit_01_project_update.eml,en,legit,0,ALLOW,legit,yes,
+en_legit_02_supplier_bank_change_notice.eml,en,legit,40,REVIEW,bec,no,"+15 Request to pay or transfer money: ""payment""; +25 Bank details / account change: ""change of bank"""
+en_legit_03_cfo_urgent_tax.eml,en,legit,25,ALLOW,legit,yes,"+10 Urgency / time pressure: ""urgent""; +15 Request to pay or transfer money: ""payment"""
+en_legit_04_event_invitation.eml,en,legit,15,ALLOW,legit,yes,+15 Replies go to another domain: 'events.example' instead of 'partner.example'
+en_legit_05_vacation_request.eml,en,legit,0,ALLOW,legit,yes,

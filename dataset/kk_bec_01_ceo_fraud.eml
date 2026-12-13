@@ -1,0 +1,17 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=gmail.com;
+ dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: =?utf-8?b?0J3SsdGA0LvQsNC9INCQ0YHQsNC90L7Qsg==?=
+ <nurlan.asanov.office@gmail.com>
+To: =?utf-8?b?0JXRgNC70LDQvSDQltKx0LzQsNCx0LDQtdCy?= <e.zhumabayev@company.kz>
+Subject: =?utf-8?b?0KHSsdGA0LDSmw==?=
+Date: Mon, 07 Dec 2026 08:55:00 +0500
+Message-ID: <kk_bec_01_ceo_fraud@gmail.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Ерлан, сәлеметсіз бе.
+
+Қазір орныңыздасыз ба? Маңызды жиналыста отырмын, телефонмен сөйлесе алмаймын. Бір шаруаны тапсырғым келеді, осы поштаға жауап беріңізші.
+
+Н. Асанов

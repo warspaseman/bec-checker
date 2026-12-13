@@ -1,0 +1,23 @@
+Authentication-Results: mx.company.kz; spf=fail smtp.mailfrom=company.kz;
+ dkim=none; dmarc=fail header.from=company.kz
+From: "Nurlan Asanov, CEO" <n.asanov@company.kz>
+To: Dinara Akhmetova <d.akhmetova@company.kz>
+Reply-To: nurlan.asanov.ceo@gmail.com
+Subject: Confidential acquisition - wire needed
+Date: Fri, 11 Dec 2026 13:25:00 +0500
+Message-ID: <en_bec_01_ceo_fraud@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Dinara,
+
+We are finalizing the acquisition we discussed and the lawyers need the deposit wired before the end of the day. The amount is USD 48,500.
+
+Beneficiary: Example Holdings Ltd
+IBAN: KZ09 5550 0009 8765 4321
+Reference: Project North
+
+This is strictly confidential until the public announcement, so please handle it personally and do not discuss it with the team. Email me back once it is done; I am in meetings all afternoon.
+
+Nurlan

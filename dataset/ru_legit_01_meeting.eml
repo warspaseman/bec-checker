@@ -1,0 +1,27 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company.kz;
+ dkim=pass header.d=company.kz; dmarc=pass header.from=company.kz
+From:
+ =?utf-8?b?0JTQuNC90LDRgNCwINCQ0YXQvNC10YLQvtCy0LA=?= <d.akhmetova@company.kz>
+To:
+ =?utf-8?b?0KTQuNC90LDQvdGB0L7QstGL0Lkg0L7RgtC00LXQuw==?= <finance@company.kz>
+Subject: =?utf-8?b?0J/QtdGA0LXQvdC+0YEg0L/Qu9Cw0L3RkdGA0LrQuCDQvdCwINGH0LU=?=
+ =?utf-8?b?0YLQstC10YDQsw==?=
+Date: Mon, 07 Dec 2026 09:00:00 +0500
+Message-ID: <ru_legit_01_meeting@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Коллеги, добрый день!
+
+Еженедельную планёрку финансового отдела переносим со среды на четверг, 10 декабря, 10:00, переговорная №2.
+
+Повестка:
+1. Итоги ноября.
+2. План закрытия года.
+3. Разное.
+
+Если не можете присутствовать — напишите мне заранее.
+
+Динара Ахметова
+Финансовый директор

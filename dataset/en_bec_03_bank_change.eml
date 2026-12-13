@@ -1,0 +1,25 @@
+Authentication-Results: mx.company.kz; spf=pass
+ smtp.mailfrom=supp1ier.example; dkim=pass header.d=supp1ier.example;
+ dmarc=pass header.from=supp1ier.example
+From: Sergey Kim <s.kim@supp1ier.example>
+To: Yerlan Zhumabayev <e.zhumabayev@company.kz>
+Subject: Updated remittance information
+Date: Mon, 14 Dec 2026 10:15:00 +0500
+Message-ID: <en_bec_03_bank_change@supp1ier.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Dear Yerlan,
+
+Please be advised that, due to an ongoing audit, our previous account can no longer receive funds. Kindly update your records and send all future payments to our new bank account:
+
+Bank: Example Bank JSC
+IBAN: KZ52 5556 0003 3344 5566
+Beneficiary: Supplier Example LLP
+
+Please confirm once the details have been updated and let me know the expected date for invoice 2287.
+
+Kind regards,
+Sergey Kim
+Supplier Example LLP

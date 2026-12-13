@@ -1,0 +1,22 @@
+Authentication-Results: mx.company.kz; spf=pass
+ smtp.mailfrom=officepro-services.example; dkim=pass
+ header.d=officepro-services.example; dmarc=pass
+ header.from=officepro-services.example
+From: Accounts Receivable <billing@officepro-services.example>
+To: Yerlan Zhumabayev <e.zhumabayev@company.kz>
+Subject: Overdue: INV-77812
+Date: Tue, 08 Dec 2026 11:50:00 +0500
+Message-ID: <en_bec_02_fake_invoice@officepro-services.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hello,
+
+Our records show that invoice INV-77812 for IT support services (November) is still outstanding. The balance due is KZT 1,950,000.
+
+Kindly arrange settlement by Friday to avoid a late fee. Bank details are included on the invoice.
+
+Best regards,
+Accounts Receivable
+OfficePro Services

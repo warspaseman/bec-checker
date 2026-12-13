@@ -1,0 +1,20 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company.kz;
+ dkim=pass header.d=company.kz; dmarc=pass header.from=company.kz
+From: =?utf-8?b?0J3Rg9GA0LvQsNC9INCQ0YHQsNC90L7Qsg==?= <n.asanov@company.kz>
+To: =?utf-8?b?0JXRgNC70LDQvSDQltGD0LzQsNCx0LDQtdCy?= <e.zhumabayev@company.kz>
+Subject: =?utf-8?b?0KHRgNC+0YfQvdC+OiDQvtC/0LvQsNGC0LAg0LDRgNC10L3QtNGLINC3?=
+ =?utf-8?b?0LAg0LTQtdC60LDQsdGA0Yw=?=
+Date: Wed, 09 Dec 2026 09:15:00 +0500
+Message-ID: <ru_legit_03_director_urgent@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Ерлан, добрый день.
+
+Арендодатель напомнил, что оплата за декабрь должна поступить до конца дня, иначе начислят пеню. Счёт лежит в 1С, договор аренды у вас в папке.
+
+Прошу оплатить сегодня в обычном порядке, Динара Маратовна в курсе и согласовала.
+
+Спасибо.
+Н. Асанов

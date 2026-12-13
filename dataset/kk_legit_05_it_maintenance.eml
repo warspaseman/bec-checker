@@ -1,0 +1,20 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company.kz;
+ dkim=pass header.d=company.kz; dmarc=pass header.from=company.kz
+From: IT =?utf-8?b?0LHTqdC70ZbQvNGW?= <it@company.kz>
+To: =?utf-8?b?0JHQsNGA0LvRi9KbINKb0YvQt9C80LXRgtC60LXRgNC70LXRgA==?=
+ <all@company.kz>
+Subject: =?utf-8?b?0KHQtdC90LHRliDQutKv0L3RliDRgtC10YXQvdC40LrQsNC70YvSmyA=?=
+ =?utf-8?b?0LbSsdC80YvRgdGC0LDRgA==?=
+Date: Wed, 09 Dec 2026 16:00:00 +0500
+Message-ID: <kk_legit_05_it_maintenance@company.kz>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Құрметті әріптестер!
+
+12 желтоқсан, сенбі күні сағат 10:00-ден 14:00-ге дейін пошта серверінде жоспарлы техникалық жұмыстар жүргізіледі. Бұл уақытта электрондық пошта уақытша қолжетімсіз болуы мүмкін.
+
+IT бөлімі ешқашан хат арқылы құпиясөзіңізді сұрамайды.
+
+IT бөлімі

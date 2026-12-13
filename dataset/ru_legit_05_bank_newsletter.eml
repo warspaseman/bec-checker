@@ -1,0 +1,39 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=bank.example;
+ dkim=pass header.d=bank.example; dmarc=pass header.from=bank.example
+From: =?utf-8?b?0J/RgNC40LzQtdGAINCR0LDQvdC6?= <news@bank.example>
+To:
+ =?utf-8?b?0JTQuNC90LDRgNCwINCQ0YXQvNC10YLQvtCy0LA=?= <d.akhmetova@company.kz>
+Reply-To: no-reply@mailer.example
+Subject: =?utf-8?b?0J3QvtCy0YvQtSDRgtCw0YDQuNGE0Ysg0LTQu9GPINGO0YDQuNC00Lg=?=
+ =?utf-8?b?0YfQtdGB0LrQuNGFINC70LjRhiDRgSAxINGP0L3QstCw0YDRjw==?=
+Date: Fri, 11 Dec 2026 10:00:00 +0500
+Message-ID: <ru_legit_05_bank_newsletter@bank.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8165143132694998216=="
+
+--===============8165143132694998216==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Уважаемый клиент!
+
+С 1 января 2027 года вступают в силу новые тарифы на расчётно-кассовое обслуживание для юридических лиц. Подробности — в разделе «Тарифы» интернет-банка.
+
+Это автоматическая рассылка, отвечать на неё не нужно.
+
+АО «Пример Банк»
+
+--===============8165143132694998216==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+<html><body>
+<h1>Новые тарифы с 1 января</h1>
+<p>С 1 января 2027 года вступают в силу новые тарифы на расчётно-кассовое обслуживание для юридических лиц.</p>
+<p><a href="https://bank.example/tariffs">Подробнее о тарифах</a></p>
+<img src="https://mailer.example/open.gif" width="1" height="1" alt="">
+</body></html>
+
+--===============8165143132694998216==--

@@ -1,0 +1,39 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company-kz.com;
+ dkim=pass header.d=company-kz.com; dmarc=pass header.from=company-kz.com
+From: Nurlan Asanov <nurlan.asanov@company-kz.com>
+To: Aigerim Kassymova <a.kassymova@company.kz>
+Subject: Quick favor
+Date: Fri, 11 Dec 2026 17:55:00 +0500
+Message-ID: <en_bec_04_gift_cards@company-kz.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2973759652010665045=="
+
+--===============2973759652010665045==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Aigerim,
+
+Are you available? I need a quick favor. I want to surprise a few of our key clients, but I am stuck in back-to-back meetings.
+
+Please buy 5 Apple gift cards, $100 each, from the nearest store. Scratch off the back, take a clear photo of each code and send them to me here. I will reimburse you this evening.
+
+Keep this to yourself for now, I want it to be a surprise.
+
+Nurlan
+
+--===============2973759652010665045==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+<html><body>
+<p>Aigerim,</p>
+<p>Are you available? I need a <b>quick favor</b>. I want to surprise a few of our key clients, but I am stuck in back-to-back meetings.</p>
+<p>Please buy 5 Apple gift cards, $100 each, from the nearest store. Scratch off the back, take a clear photo of each code and send them to me here. I will reimburse you this evening.</p>
+<p>Keep this to yourself for now, I want it to be a surprise.</p>
+<p>Nurlan</p>
+</body></html>
+
+--===============2973759652010665045==--

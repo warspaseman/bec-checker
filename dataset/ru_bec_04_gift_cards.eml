@@ -1,0 +1,22 @@
+Authentication-Results: mx.company.kz; spf=pass smtp.mailfrom=company-kz.com;
+ dkim=pass header.d=company-kz.com; dmarc=pass header.from=company-kz.com
+From:
+ =?utf-8?b?0J3Rg9GA0LvQsNC9INCQ0YHQsNC90L7Qsg==?= <n.asanov@company-kz.com>
+To: =?utf-8?b?0JDQudCz0LXRgNC40Lwg0JrQsNGB0YvQvNC+0LLQsA==?=
+ <a.kassymova@company.kz>
+Subject: =?utf-8?b?0J3Rg9C20L3QsCDQv9C+0LzQvtGJ0Yw=?=
+Date: Thu, 10 Dec 2026 18:47:00 +0500
+Message-ID: <ru_bec_04_gift_cards@company-kz.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Айгерим, привет.
+
+Ты на месте? Нужна небольшая помощь. Хочу поздравить ключевых клиентов, но сам не успеваю — сижу на совещании.
+
+Купи, пожалуйста, 10 подарочных карт Apple по 50 000 тенге в любом магазине рядом с офисом. Потом сотри защитный слой, сфотографируй коды и пришли мне сюда. Деньги верну сегодня же.
+
+Пока не рассказывай никому, хочу сделать сюрприз.
+
+Н. Асанов

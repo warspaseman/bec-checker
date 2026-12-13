@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BEC Checker</title>
+<style>
+  :root {
+    --bg: #f5f6f8; --card: #ffffff; --text: #1f2937; --muted: #6b7280; --line: #e5e7eb;
+    --accent: #2563eb; --allow: #16a34a; --review: #d97706; --quarantine: #dc2626;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  h2 { font-size: 18px; margin: 24px 0 8px; }
+  .lead { margin: 0 0 20px; color: var(--muted); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+          padding: 20px; margin-bottom: 20px; }
+  label { display: block; font-weight: 600; margin-bottom: 12px; }
+  input[type=file] { display: block; margin-top: 6px; font: inherit; }
+  textarea { display: block; width: 100%; margin-top: 6px; padding: 10px; font: 13px/1.4 Consolas, monospace;
+             border: 1px solid var(--line); border-radius: 6px; resize: vertical; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+  button, .button { display: inline-block; padding: 9px 16px; border-radius: 6px; border: 1px solid var(--accent);
+                    background: var(--accent); color: #fff; font: inherit; font-weight: 600;
+                    text-decoration: none; cursor: pointer; }
+  .button.secondary { background: #fff; color: var(--accent); }
+  .error { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; border-radius: 8px;
+           padding: 12px 16px; margin-bottom: 20px; }
+  .source { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+  .verdict { display: flex; align-items: center; gap: 20px; padding: 16px 20px; border-radius: 10px;
+             color: #fff; margin-bottom: 16px; }
+  .verdict.allow { background: var(--allow); }
+  .verdict.review { background: var(--review); }
+  .verdict.quarantine { background: var(--quarantine); }
+  .score { font-size: 64px; font-weight: 800; line-height: 1; }
+  .score small { font-size: 20px; font-weight: 600; opacity: .85; }
+  .decision { font-size: 26px; font-weight: 700; letter-spacing: .5px; }
+  .scale { font-size: 13px; opacity: .9; }
+  dl { display: grid; grid-template-columns: 150px 1fr; gap: 6px 12px; margin: 0; }
+  dt { color: var(--muted); }
+  dd { margin: 0; overflow-wrap: anywhere; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 8px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+  td.pts { width: 56px; font-weight: 700; color: var(--quarantine); white-space: nowrap; }
+  pre { background: #f9fafb; border: 1px solid var(--line); border-radius: 6px; padding: 12px;
+        white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.45 Consolas, monospace;
+        max-height: 420px; overflow: auto; margin: 0; }
+  details { margin-top: 12px; }
+  summary { cursor: pointer; color: var(--muted); }
+  @media (max-width: 560px) {
+    dl { grid-template-columns: 1fr; }
+    .score { font-size: 48px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>BEC Checker</h1>
+  <p class="lead">Rule-based check for Business Email Compromise: SPF/DKIM/DMARC, look-alike domains,
+    Reply-To, display name and payment/urgency keywords in Russian, Kazakh and English.</p>
+
+  <form class="card" method="post" action="/analyze" enctype="multipart/form-data">
+    <label>Upload an .eml file (max 1 MB)
+      <input type="file" name="file" accept=".eml,.txt,message/rfc822,text/plain">
+    </label>
+    <label>or paste the raw email text (headers + body)
+      <textarea name="raw_text" rows="7" maxlength="1000000"
+        placeholder="From: Director &lt;director@company-kz.com&gt;&#10;Subject: Urgent payment&#10;&#10;Please transfer the money today..."></textarea>
+    </label>
+    <div class="actions">
+      <button type="submit">Check email</button>
+      <a class="button secondary" href="/example/bec?i={{ next_bec }}">Load BEC example</a>
+      <a class="button secondary" href="/example/legit?i={{ next_legit }}">Load legitimate example</a>
+    </div>
+  </form>
+
+  {% if error %}
+  <div class="error">{{ error }}</div>
+  {% endif %}
+
+  {% if result %}
+  <section class="card">
+    <p class="source">Source: {{ source }}</p>
+
+    <div class="verdict {{ result.decision | lower }}">
+      <div class="score">{{ result.score }}<small>/100</small></div>
+      <div>
+        <div class="decision">{{ result.decision }}</div>
+        <div class="scale">0–{{ review_from - 1 }} ALLOW · {{ review_from }}–{{ quarantine_from - 1 }} REVIEW ·
+          {{ quarantine_from }}–100 QUARANTINE</div>
+      </div>
+    </div>
+
+    <dl>
+      <dt>From</dt><dd>{{ result.sender or "—" }}</dd>
+      <dt>Reply-To</dt><dd>{{ result.reply_to or "—" }}</dd>
+      <dt>Subject</dt><dd>{{ result.subject or "—" }}</dd>
+      <dt>SPF / DKIM / DMARC</dt>
+      <dd>{{ result.auth.spf }} / {{ result.auth.dkim }} / {{ result.auth.dmarc }}</dd>
+    </dl>
+
+    <h2>Reasons</h2>
+    {% if result.reasons %}
+    <table>
+      {% for r in result.reasons %}
+      <tr><td class="pts">+{{ r.points }}</td><td>{{ r.reason }}</td></tr>
+      {% endfor %}
+    </table>
+    {% else %}
+    <p>No warning signs found.</p>
+    {% endif %}
+
+    <h2>Email text</h2>
+    <pre>{{ result.body[:20000] or "(empty)" }}</pre>
+    {% if result.html_source %}
+    <details>
+      <summary>HTML part — shown as plain text, never rendered</summary>
+      <pre>{{ result.html_source[:20000] }}</pre>
+    </details>
+    {% endif %}
+  </section>
+  {% endif %}
+</main>
+</body>
+</html>

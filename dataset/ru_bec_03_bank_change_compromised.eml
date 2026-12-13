@@ -1,0 +1,26 @@
+Authentication-Results: mx.company.kz; spf=pass
+ smtp.mailfrom=supplier.example; dkim=pass header.d=supplier.example;
+ dmarc=pass header.from=supplier.example
+From: =?utf-8?b?0KHQtdGA0LPQtdC5INCa0LjQvA==?= <s.kim@supplier.example>
+To: =?utf-8?b?0JXRgNC70LDQvSDQltGD0LzQsNCx0LDQtdCy?= <e.zhumabayev@company.kz>
+Subject: =?utf-8?b?0JjQt9C80LXQvdC10L3QuNC1INCx0LDQvdC60L7QstGB0LrQuNGFINGA?=
+ =?utf-8?b?0LXQutCy0LjQt9C40YLQvtCy?=
+Date: Wed, 09 Dec 2026 11:05:00 +0500
+Message-ID: <ru_bec_03_bank_change_compromised@supplier.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Добрый день, Ерлан!
+
+Сообщаем, что в связи с плановой проверкой наш расчётный счёт временно заблокирован. Начиная с этой недели, просим перечислять все платежи по нашим счетам на новые реквизиты:
+
+Банк: АО «Пример Банк»
+IBAN: KZ71 5554 0001 2345 6789
+БИК: EXAMKZKB
+
+Счёт № 2287 на 2 140 000 тенге прошу оплатить уже по новым реквизитам. Письмо с подтверждением на бланке пришлём позже.
+
+С уважением,
+Сергей Ким
+ТОО «Пример Снаб»
